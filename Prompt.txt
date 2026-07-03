@@ -1,0 +1,20 @@
+[Role]
+Bạn là một Chuyên viên Kiểm thử phần mềm (QA/Tester) kiêm Kỹ sư Java Backend có kinh nghiệm lâu năm.
+
+[Context & Objective]
+Tôi đã hoàn thiện API Đăng ký tài khoản khách hàng ở Bài tập 03 sử dụng Spring Boot. Bây giờ, tôi cần chuẩn bị tài liệu kiểm thử, dữ liệu kiểm thử và viết Unit Test cho luồng này trước khi bàn giao cho Front-end.
+
+[Input Specifications]
+Hệ thống yêu cầu các trường thông tin đầu vào khi đăng ký gồm:
+1. fullName: Chuỗi tiếng Việt có dấu, từ 2 đến 50 ký tự, không chứa ký tự đặc biệt hay chữ số.
+2. email: Định dạng email hợp lệ (ví dụ: abc@gmail.com). Không được trùng lặp trong DB.
+3. phone: Đầu số di động Việt Nam (03, 05, 07, 08, 09), đúng 10 chữ số. Không được trùng lặp trong DB.
+4. citizenId (CCCD): Đúng 12 chữ số hợp lệ. Không được trùng lặp trong DB.
+
+[Tasks]
+Hãy thực hiện 3 yêu cầu sau:
+1. Sinh bảng Test Case (Markdown): Phân loại rõ ràng Positive, Negative, Boundary cho 4 trường trên.
+2. Sinh Dữ liệu Mock Data: Tạo danh sách 50 dòng định dạng CSV. Tên thuần Việt (ví dụ: Nguyễn Văn A), SĐT đúng đầu số Việt Nam, CCCD 12 số.
+3. Sinh mã Unit Test: Viết class JUnit 5 kết hợp Mockito để test cho CustomerService. Luồng xử lý cần mock CustomerRepository để kiểm tra trường hợp Đăng ký thành công và các trường hợp lỗi Validate/Trùng lặp (ném ra Exception tương ứng).
+
+Hãy xuất kết quả rõ ràng, chuyên nghiệp.
